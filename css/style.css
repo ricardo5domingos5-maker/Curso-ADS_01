@@ -1,0 +1,32 @@
+p{
+    background-color:yellow;
+    text-align: center;
+    color:black;
+}
+h1{
+    color:#fcce00;
+    font-size: 12px;
+    background: blue;
+    color: cyan;
+    text-align: center;
+
+}
+body{
+background-color: green;
+  padding: 10px;
+}
+body{
+ color: rgb(0, 0, 0);
+}
+h1{
+color: rgb(0, 0, 0);
+}
+.menu{
+    background-color: rgb(202, 0, 0);
+    color: white;
+    text-align: center;
+}
+p.uppercase{
+    text-transform:uppercase;.
+    font-family "Times New Roma", Times, serif;
+}
